@@ -2,6 +2,22 @@
 
 Open, wallet-agnostic TypeScript client for the InboxStamp x402 email protocol.
 
+## Build from source
+
+Until the first npm release is signed and published, use the public source repository:
+
+```sh
+git clone https://github.com/joshmayr/inboxstamp-sdk.git
+cd inboxstamp-sdk
+npm install
+npm run build
+npm test
+```
+
+The generated ESM entry point and declarations are written to `dist/`. Do not
+depend on the unpublished `@inboxstamp/sdk` npm name until a signed release is
+listed in the npm registry.
+
 Protocol discovery is public and client-independent:
 
 ```ts
