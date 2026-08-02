@@ -1,0 +1,45 @@
+{
+  "name": "@inboxstamp/sdk",
+  "version": "0.1.0",
+  "private": false,
+  "license": "MIT",
+  "homepage": "https://inboxstamp.com/developers",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joshmayr/inboxstamp-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/joshmayr/inboxstamp-sdk/issues"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run src",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@x402/core": "2.20.0",
+    "@x402/evm": "2.20.0",
+    "@x402/extensions": "2.20.0",
+    "@x402/fetch": "2.20.0",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "vitest": "4.1.10"
+  }
+}
